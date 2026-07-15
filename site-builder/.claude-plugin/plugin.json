@@ -1,0 +1,14 @@
+{
+  "name": "site-builder",
+  "version": "0.1.0",
+  "description": "Command and design skills for building single-file, unique, non-generic websites.",
+  "author": {
+    "name": "AkaShe"
+  },
+  "keywords": [
+    "web-design",
+    "frontend",
+    "site-builder",
+    "html"
+  ]
+}

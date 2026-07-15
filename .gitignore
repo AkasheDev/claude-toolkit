@@ -1,0 +1,5 @@
+node_modules/
+.project-audit/
+.DS_Store
+Thumbs.db
+*.log

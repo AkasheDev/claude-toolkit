@@ -1,0 +1,16 @@
+{
+  "name": "project-audit",
+  "version": "0.3.0",
+  "description": "14 specialist audit agents, a context-aware orchestrator, and real analysis capability (entropy-based secret detection, cyclomatic complexity, duplicate-code detection) that scan any software project for vulnerabilities, bugs, performance, dependencies, accessibility, infra, and more. Language and framework agnostic.",
+  "author": {
+    "name": "AkaShe"
+  },
+  "keywords": [
+    "audit",
+    "security",
+    "code-review",
+    "quality",
+    "performance",
+    "accessibility"
+  ]
+}

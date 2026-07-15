@@ -1,0 +1,10 @@
+{
+  "name": "project-audit-scripts",
+  "version": "0.1.0",
+  "description": "Zero-dependency Node scripts backing the project-audit plugin (project mapper, findings aggregator, drift tracking).",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

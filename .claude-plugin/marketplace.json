@@ -1,0 +1,18 @@
+{
+  "name": "claude-toolkit",
+  "owner": {
+    "name": "AkaShe"
+  },
+  "plugins": [
+    {
+      "name": "project-audit",
+      "source": "./project-audit",
+      "description": "Global audit skills that scan any project for vulnerabilities, bugs, conflicts, broken flows, gaps, redundancy, and attack surface."
+    },
+    {
+      "name": "site-builder",
+      "source": "./site-builder",
+      "description": "The /build-site command plus design skills (frontend-design, ultrathink) for building single-file, unique, non-generic websites."
+    }
+  ]
+}

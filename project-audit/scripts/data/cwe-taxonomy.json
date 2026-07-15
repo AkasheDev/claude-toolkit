@@ -1,0 +1,32 @@
+{
+  "_purpose": "Reference lookup for audit-vulnerabilities and audit-red-team so every finding can cite a real, stable CWE ID and OWASP category instead of a vague label. CWE IDs are permanent identifiers (cwe.mitre.org) and don't go stale like a scraped advisory feed would.",
+  "categories": [
+    { "pattern": "sql-injection", "cwe": "CWE-89", "owasp": "A03:2021 Injection", "typicalSeverity": "critical", "description": "Unsanitized input concatenated into a SQL query." },
+    { "pattern": "nosql-injection", "cwe": "CWE-943", "owasp": "A03:2021 Injection", "typicalSeverity": "critical", "description": "Unsanitized input used to build a NoSQL query object/operator." },
+    { "pattern": "command-injection", "cwe": "CWE-78", "owasp": "A03:2021 Injection", "typicalSeverity": "critical", "description": "Unsanitized input passed to a shell/OS command." },
+    { "pattern": "ssti", "cwe": "CWE-1336", "owasp": "A03:2021 Injection", "typicalSeverity": "critical", "description": "Unsanitized input rendered through a server-side template engine." },
+    { "pattern": "xss-reflected", "cwe": "CWE-79", "owasp": "A03:2021 Injection", "typicalSeverity": "high", "description": "Unsanitized input rendered into HTML/DOM without output encoding." },
+    { "pattern": "xss-stored", "cwe": "CWE-79", "owasp": "A03:2021 Injection", "typicalSeverity": "critical", "description": "Unsanitized input persisted then rendered for other users without output encoding." },
+    { "pattern": "insecure-deserialization", "cwe": "CWE-502", "owasp": "A08:2021 Software and Data Integrity Failures", "typicalSeverity": "critical", "description": "Untrusted data passed into a deserializer capable of instantiating arbitrary types." },
+    { "pattern": "broken-access-control", "cwe": "CWE-284", "owasp": "A01:2021 Broken Access Control", "typicalSeverity": "high", "description": "Missing or bypassable authorization check on a protected resource/action." },
+    { "pattern": "idor", "cwe": "CWE-639", "owasp": "A01:2021 Broken Access Control", "typicalSeverity": "high", "description": "Object reference exposed without verifying the caller owns/may access it." },
+    { "pattern": "privilege-escalation", "cwe": "CWE-269", "owasp": "A01:2021 Broken Access Control", "typicalSeverity": "critical", "description": "A normal-privilege actor can reach admin/privileged functionality." },
+    { "pattern": "hardcoded-credentials", "cwe": "CWE-798", "owasp": "A07:2021 Identification and Authentication Failures", "typicalSeverity": "high", "description": "Secret/credential embedded directly in source code." },
+    { "pattern": "weak-password-hash", "cwe": "CWE-916", "owasp": "A02:2021 Cryptographic Failures", "typicalSeverity": "high", "description": "Passwords hashed with a fast/unsalted algorithm (MD5, SHA1, unsalted SHA256) instead of bcrypt/scrypt/argon2." },
+    { "pattern": "weak-crypto", "cwe": "CWE-327", "owasp": "A02:2021 Cryptographic Failures", "typicalSeverity": "high", "description": "Use of a broken or deprecated cryptographic algorithm (DES, RC4, MD5 for integrity)." },
+    { "pattern": "hardcoded-iv-or-salt", "cwe": "CWE-329", "owasp": "A02:2021 Cryptographic Failures", "typicalSeverity": "high", "description": "A fixed IV or salt reused across encryptions/hashes, defeating the scheme." },
+    { "pattern": "missing-auth-check", "cwe": "CWE-306", "owasp": "A07:2021 Identification and Authentication Failures", "typicalSeverity": "critical", "description": "A sensitive function/endpoint performs no authentication check at all." },
+    { "pattern": "session-fixation", "cwe": "CWE-384", "owasp": "A07:2021 Identification and Authentication Failures", "typicalSeverity": "medium", "description": "Session identifier not regenerated after authentication." },
+    { "pattern": "csrf", "cwe": "CWE-352", "owasp": "A01:2021 Broken Access Control", "typicalSeverity": "medium", "description": "State-changing request accepted without a CSRF token/verification." },
+    { "pattern": "ssrf", "cwe": "CWE-918", "owasp": "A10:2021 Server-Side Request Forgery", "typicalSeverity": "high", "description": "Server makes an outbound request to a URL influenced by untrusted input, without validating the target." },
+    { "pattern": "path-traversal", "cwe": "CWE-22", "owasp": "A01:2021 Broken Access Control", "typicalSeverity": "high", "description": "Unsanitized input used to build a filesystem path, allowing escape outside an intended directory." },
+    { "pattern": "insecure-file-upload", "cwe": "CWE-434", "owasp": "A04:2021 Insecure Design", "typicalSeverity": "high", "description": "Uploaded file accepted without type/size/content validation." },
+    { "pattern": "mass-assignment", "cwe": "CWE-915", "owasp": "A08:2021 Software and Data Integrity Failures", "typicalSeverity": "medium", "description": "External input bound directly onto an internal object/model, including fields the caller shouldn't control." },
+    { "pattern": "sensitive-data-exposure", "cwe": "CWE-200", "owasp": "A02:2021 Cryptographic Failures", "typicalSeverity": "medium", "description": "Internal details (stack trace, version, DB error) leaked in a response." },
+    { "pattern": "missing-rate-limit", "cwe": "CWE-307", "owasp": "A07:2021 Identification and Authentication Failures", "typicalSeverity": "medium", "description": "No throttling on an endpoint vulnerable to brute-force/credential stuffing." },
+    { "pattern": "open-redirect", "cwe": "CWE-601", "owasp": "A01:2021 Broken Access Control", "typicalSeverity": "low", "description": "Redirect target taken from unvalidated user input." },
+    { "pattern": "outdated-dependency", "cwe": "CWE-1104", "owasp": "A06:2021 Vulnerable and Outdated Components", "typicalSeverity": "medium", "description": "A dependency with a known vulnerability or long past end-of-life." },
+    { "pattern": "insecure-cors", "cwe": "CWE-942", "owasp": "A05:2021 Security Misconfiguration", "typicalSeverity": "medium", "description": "CORS policy allows any origin (or reflects Origin) on endpoints that handle credentials." },
+    { "pattern": "missing-security-headers", "cwe": "CWE-693", "owasp": "A05:2021 Security Misconfiguration", "typicalSeverity": "low", "description": "Missing headers such as Content-Security-Policy, X-Content-Type-Options, Strict-Transport-Security." }
+  ]
+}
